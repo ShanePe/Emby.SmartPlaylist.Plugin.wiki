@@ -1,3 +1,3 @@
 Welcome to the Emby.SmartPlaylist.Plugin wiki!
 
-Releases
+[Releases](https://github.com/ShanePe/Emby.SmartPlaylist.Plugin/wiki/Releases)
